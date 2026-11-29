@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0-alpha72",
-  "display": "alpha72",
-  "code": 271,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha72.apk",
+  "version": "2.0.0-alpha73",
+  "display": "alpha73",
+  "code": 272,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha73.apk",
   "pc": "",
   "mac": "",
-  "notes": "แก้ไข PDF: ใส่ข้อความ/รูป ทุกหน้าหรือแยกหน้า · ปิดทับข้อความเดิม · เอา Mask ออกจากพิมพ์รูป/PDF"
+  "notes": "กรอบชิ้นงานที่หมุนตรงตามจริง · เลือกหน้าที่ชิ้นงานแสดง (ทุกหน้า/คี่/คู่/ทีละหน้า) · พิมพ์หน้าคี่/คู่/กำหนดเอง"
 }
