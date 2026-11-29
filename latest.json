@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0-alpha69",
-  "display": "alpha69",
-  "code": 268,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha69.apk",
+  "version": "2.0.0-alpha70",
+  "display": "alpha70",
+  "code": 269,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha70.apk",
   "pc": "",
   "mac": "",
-  "notes": "เลือกชิ้นงานแล้วแผงตั้งค่าขึ้นแทนเมนูไอคอนด้านล่าง"
+  "notes": "ตัวอย่างพิมพ์เขียวสด · เลือกชิ้นงานเก็บลงคลัง · สมุดรายชื่อ/สแกนในเพิ่มข้อความ · ตัดรูปเป็นรูปทรง (Mask)"
 }
