@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0-alpha71",
-  "display": "alpha71",
-  "code": 270,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha71.apk",
+  "version": "2.0.0-alpha72",
+  "display": "alpha72",
+  "code": 271,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha72.apk",
   "pc": "",
   "mac": "",
-  "notes": "แก้ตัวอย่างพิมพ์เขียวผิดสัดส่วนบนจอกว้าง"
+  "notes": "แก้ไข PDF: ใส่ข้อความ/รูป ทุกหน้าหรือแยกหน้า · ปิดทับข้อความเดิม · เอา Mask ออกจากพิมพ์รูป/PDF"
 }
