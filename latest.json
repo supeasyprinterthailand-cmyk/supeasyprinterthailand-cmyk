@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0-alpha74",
-  "display": "alpha74",
-  "code": 273,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha74.apk",
+  "version": "2.0.0-alpha75",
+  "display": "alpha75",
+  "code": 274,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha75.apk",
   "pc": "",
   "mac": "",
-  "notes": "Windows/Mac: USB ต่อตรง ไม่ต้องลงไดรเวอร์"
+  "notes": "แก้ไฟล์ .epbl บน Windows/Mac: เลือกที่บันทึกได้ ดับเบิลคลิกเปิดแอปได้"
 }
