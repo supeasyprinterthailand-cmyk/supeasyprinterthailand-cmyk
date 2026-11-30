@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0-alpha73",
-  "display": "alpha73",
-  "code": 272,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha73.apk",
+  "version": "2.0.0-alpha74",
+  "display": "alpha74",
+  "code": 273,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha74.apk",
   "pc": "",
   "mac": "",
-  "notes": "กรอบชิ้นงานที่หมุนตรงตามจริง · เลือกหน้าที่ชิ้นงานแสดง (ทุกหน้า/คี่/คู่/ทีละหน้า) · พิมพ์หน้าคี่/คู่/กำหนดเอง"
+  "notes": "Windows/Mac: USB ต่อตรง ไม่ต้องลงไดรเวอร์"
 }
