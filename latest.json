@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0-alpha78",
-  "display": "alpha78",
-  "code": 277,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha78.apk",
+  "version": "2.0.0-alpha79",
+  "display": "alpha79",
+  "code": 278,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha79.apk",
   "pc": "",
   "mac": "",
-  "notes": "สวิตช์เพิ่มทุกหน้าอยู่ใต้ปุ่ม · USB ต่อตรงหาเครื่องได้กว้างขึ้น · ปุ่มดูรายละเอียด USB"
+  "notes": "USB ต่อตรง Windows: รองรับ WinUSB/libusbK · ชื่อเครื่องถูกต้อง"
 }
