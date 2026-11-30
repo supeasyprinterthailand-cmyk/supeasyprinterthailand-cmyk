@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0-alpha79",
-  "display": "alpha79",
-  "code": 278,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha79.apk",
+  "version": "2.0.0-alpha80",
+  "display": "alpha80",
+  "code": 279,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha80.apk",
   "pc": "",
   "mac": "",
-  "notes": "USB ต่อตรง Windows: รองรับ WinUSB/libusbK · ชื่อเครื่องถูกต้อง"
+  "notes": "แก้ Windows หาเครื่องพิมพ์ USB ไม่เจอ (GUID usbprint ผิด) — ส่ง TSPL ตรงได้ไม่ต้องลงไดรเวอร์"
 }
