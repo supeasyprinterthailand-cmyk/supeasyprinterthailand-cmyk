@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0-alpha82",
-  "display": "alpha82",
-  "code": 281,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha82.apk",
+  "version": "2.0.0-alpha83",
+  "display": "alpha83",
+  "code": 282,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha83.apk",
   "pc": "",
   "mac": "",
-  "notes": "ใบเสร็จ: ช่องว่างหัว/ท้ายใบเสร็จ + กำหนดความยาวเองได้"
+  "notes": "ใบเสร็จซ่อนเมนูฉลาก · พรีวิวพิมพ์เลื่อนดูหน้า/ตามหน้าที่เลือก · ปุ่มพิมพ์ในหน้าปรับรูป/PDF"
 }
