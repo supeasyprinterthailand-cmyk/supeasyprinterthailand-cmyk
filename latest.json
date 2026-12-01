@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0-alpha80",
-  "display": "alpha80",
-  "code": 279,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha80.apk",
+  "version": "2.0.0-alpha81",
+  "display": "alpha81",
+  "code": 280,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha81.apk",
   "pc": "",
   "mac": "",
-  "notes": "แก้ Windows หาเครื่องพิมพ์ USB ไม่เจอ (GUID usbprint ผิด) — ส่ง TSPL ตรงได้ไม่ต้องลงไดรเวอร์"
+  "notes": "ใบเสร็จความยาวอัตโนมัติตามชิ้นงาน — ตัดกระดาษพอดีงาน ไม่ต้องตั้งความสูง"
 }
