@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0-alpha81",
-  "display": "alpha81",
-  "code": 280,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha81.apk",
+  "version": "2.0.0-alpha82",
+  "display": "alpha82",
+  "code": 281,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha82.apk",
   "pc": "",
   "mac": "",
-  "notes": "ใบเสร็จความยาวอัตโนมัติตามชิ้นงาน — ตัดกระดาษพอดีงาน ไม่ต้องตั้งความสูง"
+  "notes": "ใบเสร็จ: ช่องว่างหัว/ท้ายใบเสร็จ + กำหนดความยาวเองได้"
 }
