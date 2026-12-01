@@ -1,9 +1,13 @@
 {
-  "version": "2.0.0-alpha83",
-  "display": "alpha83",
-  "code": 282,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha83.apk",
+  "version": "2.0.0-alpha84",
+  "display": "alpha84",
+  "code": 283,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha84.apk",
   "pc": "",
+  "pcParts": [
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha84.part1",
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha84.part2"
+  ],
   "mac": "",
-  "notes": "ใบเสร็จซ่อนเมนูฉลาก · พรีวิวพิมพ์เลื่อนดูหน้า/ตามหน้าที่เลือก · ปุ่มพิมพ์ในหน้าปรับรูป/PDF"
+  "notes": "Windows ไฟล์เดียวรันได้เลย + อัปเดต PC จาก GitHub"
 }
