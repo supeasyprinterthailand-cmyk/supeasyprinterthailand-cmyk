@@ -1,7 +1,7 @@
 {
   "version": "2.0.0-alpha90",
   "display": "alpha90",
-  "code": 291,
+  "code": 292,
   "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha90.apk",
   "pc": "",
   "pcParts": [
@@ -9,5 +9,5 @@
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha90.part2"
   ],
   "mac": "",
-  "notes": "ทิศทางแนวนอน 90°/270° · ถามปรับขนาดรูปหลังแทรก/ครอป/ปรับ"
+  "notes": "ลิงก์ทุกหน้า (มือถือ) · ลูกศรเลื่อนหน้า · ค้นหาเลขหน้า · ลบพื้นหลังแม่นขึ้น"
 }
