@@ -1,13 +1,13 @@
 {
-  "version": "2.0.0-alpha86",
-  "display": "alpha86",
-  "code": 285,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha86.apk",
+  "version": "2.0.0-alpha87",
+  "display": "alpha87",
+  "code": 286,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha87.apk",
   "pc": "",
   "pcParts": [
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha86.part1",
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha86.part2"
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha87.part1",
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha87.part2"
   ],
   "mac": "",
-  "notes": "พิมพ์รูป/PDF: เลือกเครื่อง+ตั้งค่าที่แถบล่าง · เอาขนาดกระดาษเก่าออกจากแถบเครื่องพิมพ์"
+  "notes": "ขนาดกระดาษที่ตั้งเองขึ้นปุ่มลัด · พิมพ์ซ้ำ N ชุด · MASK กลับมาในฟิลเตอร์"
 }
