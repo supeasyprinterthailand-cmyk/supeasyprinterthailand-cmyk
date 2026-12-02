@@ -1,13 +1,13 @@
 {
-  "version": "2.0.0-alpha89",
-  "display": "alpha89",
-  "code": 290,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha89.apk",
+  "version": "2.0.0-alpha90",
+  "display": "alpha90",
+  "code": 291,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha90.apk",
   "pc": "",
   "pcParts": [
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha89.part1",
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha89.part2"
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha90.part1",
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha90.part2"
   ],
   "mac": "",
-  "notes": "ตัวอย่างก่อนพิมพ์เลื่อนดูได้ครบทุกดวง · พรีวิวหลายดวงต่อแถว · เลขรันพิมพ์ซ้ำ"
+  "notes": "ทิศทางแนวนอน 90°/270° · ถามปรับขนาดรูปหลังแทรก/ครอป/ปรับ"
 }
