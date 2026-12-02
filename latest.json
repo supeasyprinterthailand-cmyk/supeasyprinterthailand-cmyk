@@ -1,13 +1,13 @@
 {
-  "version": "2.0.0-alpha91",
-  "display": "alpha91",
-  "code": 293,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha91.apk",
+  "version": "2.0.0-alpha92",
+  "display": "alpha92",
+  "code": 294,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha92.apk",
   "pc": "",
   "pcParts": [
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha91.part1",
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha91.part2"
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha92.part1",
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha92.part2"
   ],
   "mac": "",
-  "notes": "MASK ย้าย/ย่อขยายรูปทรงได้ (แตะสองครั้งที่รูป) · แก้ไข PDF แตะโดนง่ายขึ้น แตะค้างลากย้าย และย่อ/ขยายได้"
+  "notes": "คู่มือใหม่: มีเลขลำดับบนรูป ค้นหาด้วยคำ ย้ายมาหน้าแรก ครอบคลุมเทมเพลต บาร์โค้ด เลขรัน Excel คลัง ใบปะหน้า ฉลากยา 3 แถว แถบดำ พิมพ์รูป พิมพ์จากเว็บ รูปทรง"
 }
