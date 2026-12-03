@@ -1,7 +1,7 @@
 {
   "version": "2.0.0-alpha93",
   "display": "alpha93",
-  "code": 295,
+  "code": 296,
   "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha93.apk",
   "pc": "",
   "pcParts": [
@@ -9,5 +9,5 @@
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha93.part2"
   ],
   "mac": "",
-  "notes": "เปลี่ยนชื่อเป็น EasyPrint + โลโก้ใหม่ · หน้าตาแอปใหม่ 5 แบบ (ตั้งค่า › ธีมและหน้าตา) ฟังก์ชันครบเท่าเดิม"
+  "notes": "คู่มือบนมือถือ: แป้นพิมพ์ไม่บังช่องค้นหา · ซ่อนแถบเมนูล่างตอนพิมพ์ · Windows ไอคอนโปรแกรมเป็น EasyPrint"
 }
