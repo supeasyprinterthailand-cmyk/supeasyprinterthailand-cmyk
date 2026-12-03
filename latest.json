@@ -1,13 +1,13 @@
 {
-  "version": "2.0.0-alpha92",
-  "display": "alpha92",
-  "code": 294,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha92.apk",
+  "version": "2.0.0-alpha93",
+  "display": "alpha93",
+  "code": 295,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha93.apk",
   "pc": "",
   "pcParts": [
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha92.part1",
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha92.part2"
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha93.part1",
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha93.part2"
   ],
   "mac": "",
-  "notes": "คู่มือใหม่: มีเลขลำดับบนรูป ค้นหาด้วยคำ ย้ายมาหน้าแรก ครอบคลุมเทมเพลต บาร์โค้ด เลขรัน Excel คลัง ใบปะหน้า ฉลากยา 3 แถว แถบดำ พิมพ์รูป พิมพ์จากเว็บ รูปทรง"
+  "notes": "เปลี่ยนชื่อเป็น EasyPrint + โลโก้ใหม่ · หน้าตาแอปใหม่ 5 แบบ (ตั้งค่า › ธีมและหน้าตา) ฟังก์ชันครบเท่าเดิม"
 }
