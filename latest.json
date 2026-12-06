@@ -1,7 +1,7 @@
 {
   "version": "2.0.0-alpha94",
   "display": "alpha94",
-  "code": 298,
+  "code": 299,
   "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha94.apk",
   "pc": "",
   "pcParts": [
@@ -9,5 +9,5 @@
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha94.part2"
   ],
   "mac": "",
-  "notes": "พิมพ์หลายหน้าบนกระดาษ 3 แถว: หน้า 1-2-3 เรียงต่อกันในแถวเดียว · กำหนดจำนวนดวงแยกทีละหน้าได้"
+  "notes": "แก้เลขรันงานหลายหน้า: แต่ละหน้านับเลขของตัวเอง"
 }
