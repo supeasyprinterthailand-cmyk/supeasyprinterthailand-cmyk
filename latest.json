@@ -1,13 +1,13 @@
 {
-  "version": "2.0.0-alpha93",
-  "display": "alpha93",
-  "code": 297,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha93.apk",
+  "version": "2.0.0-alpha94",
+  "display": "alpha94",
+  "code": 298,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha94.apk",
   "pc": "",
   "pcParts": [
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha93.part1",
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha93.part2"
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha94.part1",
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha94.part2"
   ],
   "mac": "",
-  "notes": "มือถือ: แถบเมนูล่างไม่บังเนื้อหา เลื่อนลงสุดเห็นปุ่มสุดท้ายครบ"
+  "notes": "พิมพ์หลายหน้าบนกระดาษ 3 แถว: หน้า 1-2-3 เรียงต่อกันในแถวเดียว · กำหนดจำนวนดวงแยกทีละหน้าได้"
 }
