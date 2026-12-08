@@ -1,7 +1,7 @@
 {
   "version": "2.0.0-alpha94",
   "display": "alpha94",
-  "code": 300,
+  "code": 301,
   "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha94.apk",
   "pc": "",
   "pcParts": [
@@ -9,5 +9,5 @@
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha94.part2"
   ],
   "mac": "",
-  "notes": "เปิดเลขรันแล้วล้าง 1234567890 อัตโนมัติ · คาลิเบรตขนาดงานล่าสุด (เช่น 100×25)"
+  "notes": "ใบเสร็จตัดชิดท้าย · คอม: คลิกค้างพื้นสีฟ้าลากเลื่อนหน้างาน"
 }
