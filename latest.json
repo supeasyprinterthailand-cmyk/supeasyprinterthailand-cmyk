@@ -1,13 +1,13 @@
 {
   "version": "2.0.0-alpha94",
   "display": "alpha94",
-  "code": 302,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-alpha94.apk",
+  "code": 303,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-alpha94.apk",
   "pc": "",
   "pcParts": [
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha94.part1",
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/Easyprintbarbel-V2-PC-update-alpha94.part2"
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha94.part1",
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha94.part2"
   ],
-  "mac": "",
-  "notes": "Windows: แก้เปิดโปรแกรมไม่ได้ในเครื่องที่ชื่อผู้ใช้เป็นภาษาไทย"
+  "mac": "https://drive.usercontent.google.com/download?id=1AIxERbwkB5cWpTyLD6Z0JZIYmcYYNnGO&export=download&confirm=t",
+  "notes": "ชื่อไฟล์ดาวน์โหลดใหม่ EasyPrintApp"
 }
