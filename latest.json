@@ -1,13 +1,13 @@
 {
   "version": "2.0.0-alpha94",
   "display": "alpha94",
-  "code": 303,
+  "code": 304,
   "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-alpha94.apk",
   "pc": "",
   "pcParts": [
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha94.part1",
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha94.part2"
   ],
-  "mac": "https://drive.usercontent.google.com/download?id=1AIxERbwkB5cWpTyLD6Z0JZIYmcYYNnGO&export=download&confirm=t",
-  "notes": "ชื่อไฟล์ดาวน์โหลดใหม่ EasyPrintApp"
+  "mac": "",
+  "notes": "พิมพ์ PDF: จำนวนหน้าต่อแผ่น 1/2/4/6/9/16"
 }
