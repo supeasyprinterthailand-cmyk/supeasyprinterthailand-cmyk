@@ -1,7 +1,7 @@
 {
   "version": "2.0.0-alpha94",
   "display": "alpha94",
-  "code": 305,
+  "code": 306,
   "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-alpha94.apk",
   "pc": "",
   "pcParts": [
@@ -9,5 +9,5 @@
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha94.part2"
   ],
   "mac": "https://drive.usercontent.google.com/download?id=1AIxERbwkB5cWpTyLD6Z0JZIYmcYYNnGO&export=download&confirm=t",
-  "notes": "คัดลอก/วางข้ามงาน+จากโปรแกรมอื่น · เลือกขนาดกระดาษไดรเวอร์ได้ทันที · แท็บหลายงานบนคอม"
+  "notes": "บาร์โค้ดพิมพ์ตรงกับที่เห็นบนจอ · สแกนด้วยกล้องใส่ข้อมูลบาร์โค้ด"
 }
