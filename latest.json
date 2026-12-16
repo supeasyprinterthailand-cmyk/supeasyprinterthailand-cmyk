@@ -1,13 +1,13 @@
 {
   "version": "2.0.0-alpha94",
   "display": "alpha94",
-  "code": 307,
+  "code": 308,
   "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-alpha94.apk",
   "pc": "",
   "pcParts": [
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha94.part1",
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha94.part2"
   ],
-  "mac": "https://drive.usercontent.google.com/download?id=1AIxERbwkB5cWpTyLD6Z0JZIYmcYYNnGO&export=download&confirm=t",
-  "notes": "เพิ่มทุกหน้าใช้กับเทมเพลต/คลัง/วาง · รูปและ PDF ใหม่ไม่ใส่ฟิลเตอร์"
+  "mac": " ",
+  "notes": "หลายหน้าต่อแผ่น: ตัวหนังสือไม่แตกเมื่อย่อ"
 }
