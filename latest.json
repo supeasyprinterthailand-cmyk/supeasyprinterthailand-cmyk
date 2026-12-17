@@ -1,7 +1,7 @@
 {
   "version": "2.0.0-alpha94",
   "display": "alpha94",
-  "code": 308,
+  "code": 309,
   "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-alpha94.apk",
   "pc": "",
   "pcParts": [
@@ -9,5 +9,5 @@
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha94.part2"
   ],
   "mac": " ",
-  "notes": "หลายหน้าต่อแผ่น: ตัวหนังสือไม่แตกเมื่อย่อ"
+  "notes": "ขนาดกระดาษไฟล์: พิมพ์กว้าง×สูงแล้วใช้ทันที มีภาพตัวอย่างขนาด · คลิกขวา/แตะค้างที่ปุ่มขนาดเพื่อแก้ไขหรือลบ"
 }
