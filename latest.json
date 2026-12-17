@@ -1,13 +1,13 @@
 {
   "version": "2.0.0-alpha95",
   "display": "alpha95",
-  "code": 310,
+  "code": 311,
   "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-alpha95.apk",
   "pc": "",
   "pcParts": [
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha95.part1",
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha95.part2"
   ],
-  "mac": "https://drive.usercontent.google.com/download?id=1g8m3x-ykigl2IRIQrsMbPIf51SZ8S4Kw&export=download&confirm=t",
-  "notes": "ขนาดกระดาษที่พิมพ์เองเพิ่มเป็นปุ่มลัดเมื่อกด Enter หรือกดสร้างเท่านั้น"
+  "mac": " ",
+  "notes": "เลือกสีพื้นหลังและสีหลักของแอปเองได้ (ตั้งค่า › ธีมและหน้าตา › สีของแอป)"
 }
