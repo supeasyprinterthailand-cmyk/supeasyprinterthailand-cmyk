@@ -1,7 +1,7 @@
 {
   "version": "2.0.0-alpha95",
   "display": "alpha95",
-  "code": 311,
+  "code": 312,
   "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-alpha95.apk",
   "pc": "",
   "pcParts": [
@@ -9,5 +9,5 @@
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha95.part2"
   ],
   "mac": " ",
-  "notes": "เลือกสีพื้นหลังและสีหลักของแอปเองได้ (ตั้งค่า › ธีมและหน้าตา › สีของแอป)"
+  "notes": "Windows: ไม่มีหน้าต่าง CMD สีดำโผล่ตอนเปิดโปรแกรมหรือตอนอัปเดตแล้ว"
 }
