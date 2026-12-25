@@ -1,13 +1,13 @@
 {
-  "version": "2.0.0-alpha95",
-  "display": "alpha95",
-  "code": 312,
-  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-alpha95.apk",
+  "version": "2.0.0-beta1",
+  "display": "BETA 1",
+  "code": 313,
+  "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-beta1.apk",
   "pc": "",
   "pcParts": [
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha95.part1",
-    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-alpha95.part2"
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-beta1.part1",
+    "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-beta1.part2"
   ],
   "mac": " ",
-  "notes": "Windows: ไม่มีหน้าต่าง CMD สีดำโผล่ตอนเปิดโปรแกรมหรือตอนอัปเดตแล้ว"
+  "notes": "เวอร์ชัน BETA 1 · Windows ไม่มีหน้าต่าง CMD โผล่ตอนเปิดโปรแกรม/อัปเดตแล้ว"
 }
