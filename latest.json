@@ -1,7 +1,7 @@
 {
   "version": "2.0.0-beta1",
   "display": "BETA 1",
-  "code": 313,
+  "code": 314,
   "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-beta1.apk",
   "pc": "",
   "pcParts": [
@@ -9,5 +9,5 @@
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-beta1.part2"
   ],
   "mac": " ",
-  "notes": "เวอร์ชัน BETA 1 · Windows ไม่มีหน้าต่าง CMD โผล่ตอนเปิดโปรแกรม/อัปเดตแล้ว"
+  "notes": "งาน Excel: แต่ละแถวนับเป็น 1 หน้า เพิ่มหน้าต่อท้ายได้ · เพิ่มข้อความ/รูป/เทมเพลตแล้วเลือกได้ว่าลงหน้านี้ ทุกหน้า หรือระบุหน้า"
 }
