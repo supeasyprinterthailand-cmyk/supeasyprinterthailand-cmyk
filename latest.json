@@ -1,7 +1,7 @@
 {
   "version": "2.0.0-beta1",
   "display": "BETA 1",
-  "code": 316,
+  "code": 317,
   "apk": "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-beta1.apk",
   "pc": "",
   "pcParts": [
@@ -9,5 +9,5 @@
     "https://github.com/supeasyprinterthailand-cmyk/supeasyprinterthailand-cmyk/raw/main/EasyPrintApp-PC-update-beta1.part2"
   ],
   "mac": " ",
-  "notes": "งาน Excel: กดป้ายหน้าเพื่อเลือก/ค้นหาหน้า พิมพ์เลขหน้าได้ · ปุ่ม \"เพิ่มทุกหน้า\" ใช้กับหน้า Excel ได้แล้ว"
+  "notes": "ปุ่มลิงก์/ปลดลิงก์กับ Excel เห็นชัดขึ้น มีป้ายบอกสถานะ"
 }
